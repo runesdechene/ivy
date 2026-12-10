@@ -34,11 +34,7 @@ pnpm install                          # installe les deps Next/React/Mantine/Sup
 
 ## 3. Variables d'environnement
 
-```bash
-cp .env.dist .env.local
-```
-
-Puis remplir `.env.local` avec les secrets (à récupérer depuis 1Password / dashboard) :
+Créer `.env.local` à la racine, une ligne `VARIABLE=valeur` par variable ci-dessous (secrets à récupérer depuis 1Password / dashboard) :
 
 | Variable | Source |
 |----------|--------|
@@ -50,6 +46,9 @@ Puis remplir `.env.local` avec les secrets (à récupérer depuis 1Password / da
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | idem |
 | `SUPABASE_SERVICE_ROLE_KEY` | idem (⚠️ secret server-only) |
 | `NEXT_PUBLIC_APP_URL` | `http://localhost:3000` en dev |
+| `HUB_LEDGER_SECRET` | secret HMAC des jetons du module Comptes de stand (facultatif : à défaut, `SUPABASE_SERVICE_ROLE_KEY`) |
+| `MOCKUPS_CLE_AUTOMATE` | la même valeur que dans les variables Netlify : ouvre les routes mockups aux scripts (`pnpm mockups`) |
+| `MOCKUPS_SHOP_ID` | id Supabase de la boutique visée par les scripts mockups (table `shops`) |
 
 ---
 

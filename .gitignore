@@ -45,7 +45,6 @@ __pycache__/
 *.pyc
 
 .idea
-!.env.dist
 
 # local tooling (OpenWolf archive, Claude project config, Graphify outputs)
 /.wolf
